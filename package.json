@@ -1,0 +1,1 @@
+{"description":"বন্ধুমহল — ফেসবুকের আদলে বাংলা সোশ্যাল ওয়েবসাইট (নমুনা)","engines":{"node":">=18"},"main":"server.js","name":"bondhumohol","scripts":{"start":"node server.js"},"version":"1.0.0"}
